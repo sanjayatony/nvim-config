@@ -64,6 +64,7 @@ vim.pack.add({
   'https://github.com/lewis6991/gitsigns.nvim',
   'https://github.com/kdheepak/lazygit.nvim',
   'https://github.com/folke/which-key.nvim',
+  'https://github.com/jakewvincent/mkdnflow.nvim'
 })
 
 -- ============================================================================
@@ -83,6 +84,8 @@ require('mini.files').setup()
 require('mini.pick').setup()
 require('mini.comment').setup()
 require('mini.icons').setup()
+require('mkdnflow').setup()
+require('mini.tabline').setup()
 
 -- ============================================================================
 -- Treesitter
